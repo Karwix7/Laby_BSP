@@ -1,3 +1,8 @@
+ni = int(input())
 lista = []
-input(lista.append(5))
-print(lista)
+if ni != 0:
+    for i in range(ni):
+        a = int(input())
+        lista.append(a)
+    for i in range(ni):
+        print(lista[i])
